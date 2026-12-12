@@ -1,0 +1,16 @@
+body { font-family: Arial, sans-serif; background: #e8eef7; display: flex;
+       justify-content: center; align-items: center; min-height: 100vh; margin: 0; }
+.card { background: white; padding: 30px; border-radius: 12px; width: 90%;
+        max-width: 380px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center; }
+form { display: flex; flex-direction: column; text-align: left; }
+input { padding: 10px; margin: 6px 0 14px; border: 1px solid #ccc; border-radius: 8px; }
+button { padding: 12px; background: #3b6fd8; color: white; border: none;
+         border-radius: 8px; cursor: pointer; font-size: 16px; }
+button:hover { background: #2a52a8; }
+#error { color: red; }
+.result { padding: 15px; border-radius: 10px; color: white; margin: 15px 0; }
+.underweight { background: #2196f3; }
+.normal { background: #4caf50; }
+.overweight { background: #fbc02d; color: black; }
+.obese { background: #e53935; }
+.error { background: #ffe0e0; color: #c00; }
